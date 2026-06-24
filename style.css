@@ -1,0 +1,24 @@
+/* Smooth System Scrollbar Design Configs */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #0b0f19;
+}
+::-webkit-scrollbar-thumb {
+    background: #1f2937;
+    border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #10b981;
+}
+
+/* Row Fade-in Engine Keyframes */
+@keyframes rowFadeInAnimation {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-row {
+    animation: rowFadeInAnimation 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
